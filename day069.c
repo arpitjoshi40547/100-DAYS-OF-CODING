@@ -11,9 +11,12 @@ void find_repeated_element(int arr[],int n)
         }
     }
     int freq[max+1];
+    for (int i = 0; i <= max; i++)
+    {
+        freq[i] = 0;
+    }
     for(int i=0;i<n;i++)
     {
-        freq[arr[i]]=0;
         if(freq[arr[i]>0])
         {
         printf("The repeated element is %d",arr[i]);
